@@ -1,0 +1,8 @@
+pnpm-lock.yaml
+dist
+.agents
+.claude
+.opencode
+.impeccable
+.next
+next-env.d.ts
