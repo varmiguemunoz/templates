@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "id": "pro-monthly", "kind": "plan", "name": "Pro", "interval": "month", "credits": 1000, "lookupKey": "pro_monthly" },
+    { "id": "pro-yearly", "kind": "plan", "name": "Pro", "interval": "year", "credits": 12000, "lookupKey": "pro_yearly" },
+    { "id": "pro-lifetime", "kind": "plan", "name": "Pro Lifetime", "interval": "lifetime", "credits": 15000, "lookupKey": "pro_lifetime" },
+    { "id": "pack-100", "kind": "pack", "name": "100 credits", "credits": 100, "lookupKey": "pack_100" },
+    { "id": "pack-500", "kind": "pack", "name": "500 credits", "credits": 500, "lookupKey": "pack_500" },
+    { "id": "pack-2000", "kind": "pack", "name": "2000 credits", "credits": 2000, "lookupKey": "pack_2000" }
+  ]
+}
