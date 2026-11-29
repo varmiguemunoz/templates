@@ -4,7 +4,7 @@ API for the React template: Clerk auth, Stripe payments, credits ledger. MongoDB
 
 ## Commands
 
-- `pnpm dev` · `pnpm build` · `pnpm typecheck` · `pnpm lint` · `pnpm format`
+- `pnpm db:up` (MongoDB in Docker) · `pnpm db:down` · `pnpm dev` · `pnpm build` · `pnpm typecheck` · `pnpm lint` · `pnpm format`
 - No unit tests. Verify with typecheck, lint (it enforces the architecture) and a real request.
 
 ## How to write code here
