@@ -1,1 +1,0 @@
-"""Shared kernel for the startup backend."""

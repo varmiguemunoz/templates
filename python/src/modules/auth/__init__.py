@@ -1,1 +1,0 @@
-"""Auth module: Clerk verification + user sync."""
